@@ -5284,7 +5284,263 @@ const subjects = [
                         title: "Aula 07 — Ângulos Internos de um triângulo: Exemplos",
                         
                         content: `
+                            <h2>Exemplos:</h2>
+
+                            <h3>a) Calcule x:</h3>
                             
+                            <div class="graph-container">
+                                <svg
+                                    class="math-graph"
+                                    viewBox="0 0 500 400"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    role="img"
+                                    aria-label="Triângulo ABC com ângulo B de 100 graus, ângulo C de 30 graus, lado AC igual a 4 e lado BC igual a x"
+                                >
+                                    <!-- A = (130.3, 135), B = (155, 275), C = (372.8, 275) -->
+
+                                    <!-- Triangle -->
+                                    <path
+                                        d="M130.3 135 L155 275 L372.8 275 Z"
+                                        fill="#888888"
+                                        fill-opacity="0.08"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linejoin="round"
+                                    />
+
+                                    <!-- Angle arcs -->
+                                    <g fill="none" stroke-width="2.5">
+
+                                        <!-- B: interior angle = 100 degrees -->
+                                        <path
+                                            d="M148.05 236.6
+                                            A39 39 0 0 1 194 275"
+                                            stroke="#8B5CF6"
+                                        />
+
+                                        <!-- C: interior angle = 30 degrees -->
+                                        <path
+                                            d="M333.8 275
+                                            A39 39 0 0 1 339.0 255.5"
+                                            stroke="#00A86B"
+                                        />
+                                    </g>
+
+                                    <!-- Angle labels -->
+                                    <g font-size="19" font-weight="bold">
+                                        <text x="180" y="240" fill="#8B5CF6">100°</text>
+                                        <text x="298" y="269" fill="#00A86B">30°</text>
+                                    </g>
+
+                                    <!-- Side labels -->
+                                    <g fill="#2563EB" font-size="21" font-weight="bold">
+                                        <text x="245" y="195">4</text>
+                                        <text x="250" y="300">x</text>
+                                    </g>
+
+                                    <!-- Vertex labels -->
+                                    <g fill="currentColor" font-size="18" font-weight="bold">
+                                        <text x="113" y="123">A</text>
+                                        <text x="135" y="298">B</text>
+                                        <text x="380" y="298">C</text>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <div class="graph-container">
+                                <svg
+                                    class="math-graph"
+                                    viewBox="0 0 500 400"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    role="img"
+                                    aria-label="Triângulo ABC com ângulo B de 100 graus, ângulo C de 30 graus, lado AC igual a 4 e lado BC igual a x"
+                                >
+                                    <!-- A = (130.3, 135), B = (155, 275), C = (372.8, 275) -->
+
+                                    <!-- Triangle -->
+                                    <path
+                                        d="M130.3 135 L155 275 L372.8 275 Z"
+                                        fill="#888888"
+                                        fill-opacity="0.08"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linejoin="round"
+                                    />
+
+                                    <!-- Angle arcs -->
+                                    <g fill="none" stroke-width="2.5">
+
+                                        <!-- B: interior angle = 100 degrees -->
+                                        <path
+                                            d="M148.05 236.6
+                                            A39 39 0 0 1 194 275"
+                                            stroke="#8B5CF6"
+                                        />
+
+                                        <!-- C: interior angle = 30 degrees -->
+                                        <path
+                                            d="M333.8 275
+                                            A39 39 0 0 1 339.0 255.5"
+                                            stroke="#00A86B"
+                                        />
+                                    </g>
+
+                                    <!-- Angle labels -->
+                                    <g font-size="19" font-weight="bold">
+                                        <text x="180" y="240" fill="#8B5CF6">100°</text>
+                                        <text x="298" y="269" fill="#00A86B">30°</text>
+                                    </g>
+
+                                    <!-- Side labels -->
+                                    <g fill="#2563EB" font-size="21" font-weight="bold">
+                                        <text x="245" y="195">20</text>
+                                        <text x="250" y="300">8</text>
+                                    </g>
+
+                                    <!-- Vertex labels -->
+                                    <g fill="currentColor" font-size="18" font-weight="bold">
+                                        <text x="113" y="123">A'</text>
+                                        <text x="135" y="298">B'</text>
+                                        <text x="380" y="298">C'</text>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>
+                                Temos dois ângulos representados nos dois triângulos os 100° e os 30°. Com isso podemos saber o quanto vale o terceiro:
+                            </p>
+
+                            <p class="equation">
+                                x + 100° + 30° = 180°<br>
+                                x = 180° - 100° - 30°<br>
+                                x = 50° &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                            </p>
+
+                            <p>
+                                Esse valor não nos importa muito, mas podemos ver que os dois triângulos são semelhantes, pois ambos tem três ângulos iguais.<br>
+                                E como são dois triângulos iguais, temos apenas que descobrir a razão de semelhança:
+                            </p>
+
+                            <p class="equation">
+                                <sup>A'C'</sup>&frasl;<sub>AC</sub> = <sup>20</sup>&frasl;<sub>4</sub> = 5
+                            </p>
+
+                            <p>
+                                Sabemos então que o triângulo A'B'C' é cinco vezes maior que o triângulo ABC, logo:
+                            </p>
+
+                            <p class="equation">
+                                <sup>B'C'</sup>&frasl;<sub>BC</sub> = <sup>8</sup>&frasl;<sub>x</sub> = 5<br>
+                                ↓<br>
+                                x = <sup>8</sup>&frasl;<sub>5</sub> = 1,6
+                            </p>
+
+                            <h3>b) Calcule x:</h3>
+
+                            <div class="graph-container">
+                                <svg
+                                    class="math-graph"
+                                    viewBox="0 0 520 470"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    role="img"
+                                    aria-label="Triângulo maior dividido por um segmento paralelo ao lado esquerdo, formando um triângulo menor"
+                                >
+                                    <!-- Main triangle -->
+                                    <!-- A = (260, 40), B' = (80, 300), C = (440, 390) -->
+
+                                    <!-- Inner vertices: midpoints of AC and B'C -->
+                                    <!-- A' = (350, 215), B = (260, 345) -->
+
+                                    <!-- Main triangle -->
+                                    <path
+                                        d="M260 40 L80 300 L440 390 Z"
+                                        fill="#888888"
+                                        fill-opacity="0.05"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linejoin="round"
+                                    />
+
+                                    <!-- Parallel cut -->
+                                    <line
+                                        x1="260" y1="345"
+                                        x2="350" y2="215"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                    />
+
+                                    <!-- Angle arcs -->
+                                    <g fill="none" stroke-width="3">
+                                        <!-- Alpha at B' -->
+                                        <path
+                                            d="M103.3 305.8
+                                            A24 24 0 0 0 93.6 280.3"
+                                            stroke="#00A86B"
+                                        />
+
+                                        <!-- Alpha at B -->
+                                        <path
+                                            d="M283.3 350.8
+                                            A24 24 0 0 0 273.6 325.3"
+                                            stroke="#00A86B"
+                                        />
+
+                                        <!-- Beta at C -->
+                                        <path
+                                            d="M416.5 384.2
+                                            A24 24 0 0 1 424.3 371.8"
+                                            stroke="#2563EB"
+                                        />
+                                    </g>
+
+                                    <!-- Angle labels -->
+                                    <g font-size="22" font-weight="bold">
+                                        <text x="112" y="285" fill="#00A86B">α</text>
+                                        <text x="290" y="325" fill="#00A86B">α</text>
+                                        <text x="405" y="365" fill="#2563EB">β</text>
+                                    </g>
+
+                                    <!-- Side measurements -->
+                                    <g fill="#888888" font-size="21" font-weight="bold">
+                                        <text x="130" y="180" transform="rotate(-55 125 145)">12</text>
+                                        <text x="305" y="260" transform="rotate(-55 315 280)">3</text>
+                                        <text x="140" y="350" transform="rotate(14 165 385)">2</text>
+                                        <text x="330" y="382" transform="rotate(14 315 415)">x</text>
+                                    </g>
+
+                                    <!-- Vertex labels -->
+                                    <g fill="currentColor" font-size="21" font-weight="bold">
+                                        <text x="250" y="25">A'</text>
+                                        <text x="48" y="315">B'</text>
+                                        <text x="245" y="375">B</text>
+                                        <text x="450" y="405">C</text>
+                                        <text x="355" y="205">A</text>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>
+                                Temos dois triângulos nessa imagem, um grande e um pequeno que, está dentro do grande. O ângulo <i>β</i> é comum aos dois triângulos e ambos têm o ângulo <i>α</i>, ou seja, são semelhantes.<br>
+                                Vamos então descobrir a razão de semelhança entre eles:
+                            </p>
+
+                            <p class="equation">
+                                <sup>A'B'</sup>&frasl;<sub>AB</sub> = <sup>12</sup>&frasl;<sub>3</sub> = 4
+                            </p>
+
+                            <p>
+                                Com isso chegamos em:
+                            </p>
+
+                            <p class="equation">
+                                <sup>B'C</sup>&frasl;<sub>BC</sub> = <sup>(2 + x)</sup>&frasl;<sub>x</sub> = 4<br>
+                                ↓<br>
+                                2 + x = 4x<br>
+                                ↓<br>
+                                2 = 3x<br>
+                                ↓<br>
+                                x = <sup>2</sup>&frasl;<sub>3</sub>
+                            </p>
                         `,
 
                         exercises: []
