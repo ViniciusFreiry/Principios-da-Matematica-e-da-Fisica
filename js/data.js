@@ -5551,7 +5551,244 @@ const subjects = [
                         title: "Aula 08 — Teorema do Ângulo Externo",
                         
                         content: `
-                            
+                            <h2>Aplicação</h2>
+
+                            <h3>Teorema do Ângulo Externo</h3>
+
+                            <p>
+                                O ângulo externo de um Δ é igual à soma dos dois ângulos internos não adjacentes.
+                            </p>
+
+                            <p>
+                                Em um triângulo com ângulos <i>α</i>, <i>β</i> e <i>γ</i>, se prolongarmos a reta do ângulo <i>α</i> teremos o seu ângulo externo <i>θ</i>.<br>
+                                Qualquer ângulo somado ao seu ângulo externo é igual a 180°, pois temos uma reta, fazendo assim um semicírculo.<br>
+                                Então: <i>α</i> + <i>θ</i> = 180°.
+                            </p>
+
+                            <p>
+                                Sabemos também que os ângulos internos de um triângulo juntos, somam 180°.<br>
+                                Temos então: <i>α</i> + <i>θ</i> = <i>α</i> + <i>β</i> + <i>γ</i><br>
+                                E simplificando: <i>θ</i> = <i>β</i> + <i>γ</i>
+                            </p>
+
+                            <p>
+                                Isso que significa: "O ângulo externo de um Δ é igual à soma dos dois ângulos internos não adjacentes".
+                            </p>
+
+                            <h2>Exemplos</h2>
+
+                            <h3>a) Calcule <i>α</i>:</h3>
+
+                            <div class="graph-container">
+                                <svg
+                                    class="math-graph"
+                                    viewBox="0 0 600 500"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    role="img"
+                                    aria-label="Triângulo com ângulo de 30 graus à esquerda, ângulo externo de 120 graus no vértice superior e ângulo alfa no vértice inferior direito"
+                                >
+                                    <!-- Triangle vertices -->
+                                    <!-- P = (80, 420), Q = (430, 218), R = (430, 420) -->
+
+                                    <!-- Triangle -->
+                                    <path
+                                        d="M80 420 L430 218 L430 420 Z"
+                                        fill="#888888"
+                                        fill-opacity="0.04"
+                                        stroke="currentColor"
+                                        stroke-width="2.8"
+                                        stroke-linejoin="round"
+                                    />
+
+                                    <!-- Extension of the inclined side -->
+                                    <line
+                                        x1="430" y1="218"
+                                        x2="560" y2="143"
+                                        stroke="currentColor"
+                                        stroke-width="2.8"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Highlighted right side -->
+                                    <line
+                                        x1="430" y1="218"
+                                        x2="430" y2="420"
+                                        stroke="#0F766E"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Angle arcs -->
+                                    <g fill="none" stroke-width="3.5" stroke-linecap="round">
+
+                                        <!-- 30 degrees -->
+                                        <path
+                                            d="M115 420
+                                            A35 35 0 0 0 110.31 402.5"
+                                            stroke="#A855F7"
+                                        />
+
+                                        <!-- Exterior angle: 120 degrees -->
+                                        <path
+                                            d="M460.31 200.5
+                                            A35 35 0 0 1 430 253"
+                                            stroke="#16A765"
+                                        />
+
+                                        <!-- Alpha: 90 degrees -->
+                                        <path
+                                            d="M395 420
+                                            A35 35 0 0 1 430 385"
+                                            stroke="#2563EB"
+                                        />
+                                    </g>
+
+                                    <!-- Angle labels -->
+                                    <g font-size="24" font-weight="bold">
+                                        <text x="130" y="412" fill="#A855F7">30°</text>
+                                        <text x="470" y="240" fill="#16A765">120°</text>
+                                        <text x="385" y="382" fill="#2563EB">α</text>
+                                    </g>
+
+                                    <!-- Vertex markers -->
+                                    <g fill="currentColor">
+                                        <circle cx="80" cy="420" r="3.5"/>
+                                        <circle cx="430" cy="218" r="3.5"/>
+                                        <circle cx="430" cy="420" r="3.5"/>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <p>
+                                Os 120° é o nosso ângulo externo e os 30° e o <i>α</i> são nossos ângulos internos não adjacentes:
+                            </p>
+
+                            <p class="equation">
+                                30° + α = 120°<br>
+                                α = 120° - 30°<br>
+                                α = 90° &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                            </p>
+
+                            <p>
+                                Podemos também descobrir o ângulo que não está representado na imagem, vamos chamar de <i>β</i>. E depois calcular o <i>α</i>:
+                            </p>
+
+                            <p class="equation">
+                                β = 180° - 120° &nbsp&nbsp&nbsp&nbsp<br>
+                                β = 60° &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<br>
+                                α + β + 30° = 180° &nbsp<br>
+                                α + 60° + 30° = 180°<br>
+                                α = 180° - 60° - 30°<br>
+                                α = 90° &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                            </p>
+
+                            <p>
+                                Veja que chegamos no mesmo resultado, mas com mais etapas.
+                            </p>
+
+                            <h3>b) Calcule <i>x</i>:</h3>
+
+                            <div class="graph-container">
+                                <svg
+                                    class="math-graph"
+                                    viewBox="0 0 650 460"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    role="img"
+                                    aria-label="Dois triângulos opostos pelo vértice, com ângulos x de 30 graus, 60 graus e ângulo externo de 150 graus"
+                                >
+                                    <!-- Vertices -->
+                                    <!-- Upper left: (40, 70) -->
+                                    <!-- Upper right: (323.2, 70) -->
+                                    <!-- Intersection: (250.3, 192.6) -->
+                                    <!-- Lower left: (150, 370) -->
+                                    <!-- Lower right: (559.6, 370) -->
+
+                                    <!-- Top horizontal side -->
+                                    <line
+                                        x1="40" y1="70"
+                                        x2="323.2" y2="70"
+                                        stroke="currentColor"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Bottom horizontal side -->
+                                    <line
+                                        x1="150" y1="370"
+                                        x2="559.6" y2="370"
+                                        stroke="#0F766E"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Descending diagonal -->
+                                    <line
+                                        x1="40" y1="70"
+                                        x2="625" y2="407.5"
+                                        stroke="currentColor"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Ascending diagonal -->
+                                    <line
+                                        x1="150" y1="370"
+                                        x2="323.2" y2="70"
+                                        stroke="#0F766E"
+                                        stroke-width="3"
+                                        stroke-linecap="round"
+                                    />
+
+                                    <!-- Angle arcs -->
+                                    <g fill="none" stroke-width="3.5" stroke-linecap="round">
+
+                                        <!-- x = 30 degrees -->
+                                        <path
+                                            d="M80 70
+                                            A40 40 0 0 1 74.64 90"
+                                            stroke="#DC2626"
+                                        />
+
+                                        <!-- 60 degrees -->
+                                        <path
+                                            d="M190 370
+                                            A40 40 0 0 0 170 335.36"
+                                            stroke="#A855F7"
+                                        />
+
+                                        <!-- Exterior angle = 150 degrees -->
+                                        <path
+                                            d="M519.6 370
+                                            A40 40 0 0 0 594.24 390"
+                                            stroke="#16A765"
+                                        />
+                                    </g>
+
+                                    <!-- Angle labels -->
+                                    <g font-size="25" font-weight="bold">
+                                        <text x="88" y="92" fill="#DC2626">x</text>
+                                        <text x="195" y="350" fill="#A855F7">60°</text>
+                                        <text x="525" y="435" fill="#16A765">150°</text>
+                                    </g>
+
+                                    <!-- Intersection point -->
+                                    <circle
+                                        cx="250.3"
+                                        cy="192.6"
+                                        r="3.5"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+                            </div>
+
+                            <p>
+                                Neste caso nem precisamos realmente da teoria que vimos, pois é perceptível que o ângulo <i>x</i> é um ângulo alterno interno do restante dos 150°. Logo:
+                            </p>
+
+                            <p class="equation">
+                                x = 180° - 150°<br>
+                                x = 30° &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                            </p>
                         `,
 
                         exercises: []
